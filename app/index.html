@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DealHound — Black Friday Deal Finder 2026</title>
+  <meta name="description" content="Real, checked Black Friday and Cyber Monday deals from Amazon US and Amazon UK — every price read at the store on 27–28 November 2026.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1 class="brand">Deal<span>Hound</span></h1>
+      <p class="tagline">Real Black Friday &amp; Cyber Monday deals, checked at the store — no invented prices, no inflated discounts.</p>
+      <span class="sale-dates">Black Friday 27 Nov &ndash; Cyber Monday 30 Nov 2026</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="list-view">
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search deals — try “AirPods”, “Kindle” or “vacuum”&hellip;" aria-label="Search deals">
+        <div class="control-row">
+          <label for="store-filter">Store</label>
+          <select id="store-filter"></select>
+          <label for="discount-filter">Discount</label>
+          <select id="discount-filter"></select>
+          <label for="sort">Sort by</label>
+          <select id="sort"></select>
+        </div>
+        <div class="chips" id="category-filter" role="group" aria-label="Filter by category"></div>
+      </div>
+      <p id="result-count" aria-live="polite"></p>
+      <div class="grid" id="deal-grid"></div>
+    </section>
+
+    <section id="deal-detail" hidden></section>
+
+    <section class="method">
+      <h2>How these deals were checked</h2>
+      <p>Every price on this page was read on Amazon US or Amazon UK, or in a deals roundup that names the store, on 27&ndash;28 November 2026. Each deal card says when its price was checked and where it was read. The discount shown is computed from the sale price and the usual price — never typed in by hand.</p>
+      <p>Signal key: <strong>NEW LOW</strong> means the lowest price we could find evidence for; <strong>CHEAPEST PRICE</strong> means the roundup&rsquo;s cheapest-price pick; <strong>STRONG PRICE</strong> means a deep, genuine cut on a proven product. Prices change fast in a sale — the store&rsquo;s page is the final word before you buy.</p>
+      <p>Product photos are real product photographs from Wikimedia Commons. DealHound is an independent finder; it is not affiliated with Amazon, Apple, Sony, Dyson, KitchenAid, Nintendo, Roku or any brand shown here.</p>
+    </section>
+  </main>
+
+  <footer>DealHound &middot; Built for make.fun&rsquo;s “Build the best real Black Friday deal finder” bounty &middot; Prices checked 27&ndash;28 Nov 2026</footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
